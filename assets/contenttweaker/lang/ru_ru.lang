@@ -1,0 +1,237 @@
+material.conductive_iron=проводящее железо
+material.pulsating_iron=пульсирующее железо
+material.energetic_alloy=энергетический сплав
+material.vibrant_alloy=энергичный сплав
+material.dark_steel=тёмная сталь
+material.lumium=люмиум
+material.signalum=сигналум
+material.enderium=эндериум
+material.electrical_steel=электротехническая сталь
+material.end_steel=эндер-сталь
+material.ardite=ардит
+material.manyullyn=манюллин
+material.omnium=омниум
+material.draconium=драконий
+material.microversium=микроверсиум
+
+item.contenttweaker.omnicoin.name=Номипенни [1]
+item.contenttweaker.omnicoin5.name=Номиникл [5]
+item.contenttweaker.omnicoin25.name=Номиквотер [25]
+item.contenttweaker.omnicoin100.name=Номидоллар [100]
+
+item.contenttweaker.woodenwidget.name=Деревянный виджет
+item.contenttweaker.stonewidget.name=Каменный виджет
+item.contenttweaker.alloywidget.name=Сплавной виджет
+item.contenttweaker.enderwidget.name=Эндер-виджет
+item.contenttweaker.stonewidgetup.name=Часть каменного виджета (верх)
+item.contenttweaker.stonewidgetdown.name=Часть каменного виджета (низ)
+item.contenttweaker.woodwidgetleft.name=Часть деревянного виджета (слева)
+item.contenttweaker.woodwidgetright.name=Часть деревянного виджета (справа)
+
+item.contenttweaker.moteoflife.name=Крупица эссенции жизни
+item.contenttweaker.moteofnature.name=Крупица эссенции природы
+item.contenttweaker.moteoffire.name=Крупица эссенции огня
+item.contenttweaker.moteofearth.name=Крупица эссенции земли
+item.contenttweaker.moteofair.name=Крупица эссенции воздуха
+item.contenttweaker.moteofwater.name=Крупица эссенции воды
+
+item.contenttweaker.primalnature.name=Изначальная эссенция природы
+item.contenttweaker.primalfire.name=Изначальная эссенция огня
+item.contenttweaker.primalearth.name=Изначальная эссенция земли
+item.contenttweaker.primalair.name=Изначальная эссенция воздуха
+item.contenttweaker.primalwater.name=Изначальная эссенция воды
+item.contenttweaker.primallife.name=Изначальная эссенция жизни
+
+item.contenttweaker.essentianeedle.name=Игла эссенции
+item.contenttweaker.runedessentianeedle.name=Рунная игла эссенции
+item.contenttweaker.ornateessentianeedle.name=Изысканная игла эссенции
+item.contenttweaker.woodenmortar.name=Деревянная ступка
+item.contenttweaker.blockofleaddust.name=Блок свинцовой пыли
+
+fluid.quicksilver=Ртуть
+fluid.aether=Эфир
+fluid.brimstone=Сера
+fluid.aquafortis=Крепкая водка
+
+item.contenttweaker.combinationcircuit.name=Примитивный процессор
+item.contenttweaker.electronicprocessor.name=Электронный процессор
+item.contenttweaker.electronicprocessorarray.name=Массив электронных процессоров
+item.contenttweaker.refinedcircuit.name=Очищенная схема
+item.contenttweaker.refinedprocessor.name=Очищенный процессор
+item.contenttweaker.refinedprocessorarray.name=Массив очищенных процессоров
+item.contenttweaker.refinedprocessormainframe.name=Мейнфрейм очищенных процессоров
+item.contenttweaker.crystalcircuit.name=Кристальная схема
+item.contenttweaker.crystalprocessorarray.name=Массив кристальных процессоров
+item.contenttweaker.crystalprocessormainframe.name=Мейнфрейм кристальных процессоров
+item.contenttweaker.quantumprocessor.name=Квантовый процессор
+item.contenttweaker.quantumprocessorarray.name=Массив квантовых процессоров
+item.contenttweaker.quantumprocessormainframe.name=Мейнфрейм квантовых процессоров
+item.contenttweaker.nanoprocessorarray.name=Массив нанопроцессоров
+item.contenttweaker.nanoprocessormainframe.name=Мейнфрейм нанопроцессоров
+item.contenttweaker.microcircuit.name=Микросхема
+item.contenttweaker.microprocessorarray.name=Массив микропроцессоров
+item.contenttweaker.microprocessormainframe.name=Мейнфрейм микропроцессоров
+
+item.contenttweaker.tieroneship.name=Микродобытчик 1-го уровня со стальной обшивкой
+item.contenttweaker.tiertwoship.name=Микродобытчик 2-го уровня с титановой обшивкой
+item.contenttweaker.tierthreeship.name=Микродобытчик 3-го уровня с обшивкой из карбида вольфрама
+item.contenttweaker.tierfourship.name=Микродобытчик 4-го уровня с сигналумовой обшивкой
+item.contenttweaker.tierfiveship.name=Микродобытчик 5-го уровня с иридиевой обшивкой
+item.contenttweaker.tiersixship.name=Микродобытчик 6-го уровня с эндериумовой обшивкой
+item.contenttweaker.tiersevenship.name=Микродракоохотник 7-го уровня с обшивкой из дракония
+item.contenttweaker.tiereightship.name=Микролевиафаноубийца 8-го уровня с обшивкой из кристальной матрицы
+item.contenttweaker.tiernineship.name=Микросолнцеед 9-го уровня с этерниевой обшивкой
+item.contenttweaker.tiertenship.name=Микровселеножнец 10-го уровня с нейтрониевой обшивкой
+item.contenttweaker.moondust.name=Лунная пыль
+item.contenttweaker.quantumflux.name=Квантовый поток
+
+item.contenttweaker.t1guidance.name=Базовая система наведения микродобытчика
+item.contenttweaker.t1laser.name=Базовый горный лазер
+item.contenttweaker.t2laser.name=Укреплённый горный лазер
+item.contenttweaker.t2guidance.name=Продвинутая система наведения микродобытчика
+item.contenttweaker.t3engine.name=Сверхзаряженный реактивный двигатель
+item.contenttweaker.t3laser.name=Массив сверхзаряженных лазеров
+
+item.contenttweaker.steelplating.name=Тяжёлая обшивка из стали
+item.contenttweaker.titaniumplating.name=Тяжёлая обшивка из титана
+item.contenttweaker.tungstencarbideplating.name=Тяжёлая обшивка из карбида вольфрама
+item.contenttweaker.signalumplating.name=Тяжёлая обшивка из сигналума
+item.contenttweaker.iridiumalloyplating.name=Тяжёлая обшивка из иридия
+item.contenttweaker.enderiumplating.name=Тяжёлая обшивка из эндериума
+item.contenttweaker.draconiumplating.name=Тяжёлая обшивка из дракония
+item.contenttweaker.crystalmatrixplating.name=Тяжёлая обшивка из кристальной матрицы
+item.contenttweaker.quantumfluxedeterniumplating.name=Тяжёлая обшивка из квантово-флюксованного этерния
+item.contenttweaker.neutroniumplating.name=Тяжёлая обшивка из нейтрония
+
+item.contenttweaker.heartofauniverse.name=Сердце вселенной
+item.contenttweaker.radiationlayer.name=Радиационный слой
+item.contenttweaker.pressurelayer.name=Слой давления
+tile.contenttweaker.excitationcoil.name=Катушка возбуждения
+item.contenttweaker.unpreparedspacehelmet.name=Неподготовленный космический шлем
+item.contenttweaker.unpreparedspacechestpiece.name=Неподготовленный космический нагрудник
+item.contenttweaker.unpreparedspaceleggings.name=Неподготовленные космические поножи
+item.contenttweaker.unpreparedspaceboots.name=Неподготовленные космические ботинки
+item.contenttweaker.cloth.name=Ткань
+item.contenttweaker.thermalcloth.name=Термоткань
+item.contenttweaker.smallgearextrudershape.name=Форма экструдера (малая шестерня)
+item.contenttweaker.creativeportabletankmold.name=Форма (творческий портативный резервуар)
+
+item.contenttweaker.conductivewire.name=Провод из проводящего железа
+item.contenttweaker.pulsatingwire.name=Провод из пульсирующего железа
+item.contenttweaker.energeticwire.name=Провод из энергетического сплава
+item.contenttweaker.vibrantwire.name=Провод из энергичного сплава
+
+item.contenttweaker.knightslimeingot.name=Слиток рыцарской слизи
+item.contenttweaker.endstonedust.name=Пыль камня Края
+item.contenttweaker.lapisarmorplate.name=Тяжёлая лазуритовая пластина
+item.contenttweaker.carbonarmorplate.name=Тяжёлая углеродная пластина
+item.contenttweaker.redstonearmorplate.name=Тяжёлая редстоуновая пластина
+tile.contenttweaker.block_dust.name=Блок пыли
+item.contenttweaker.blazepowder.name=Огненный порошок
+item.contenttweaker.grainsofinnocence.name=Крупицы невинности
+
+item.contenttweaker.hotdraconiumingot.name=Горячий слиток дракония
+item.contenttweaker.exoticmaterialscatalyst.name=Катализатор экзотических материалов
+item.contenttweaker.eternalcatalyst.name=Вечный катализатор
+item.contenttweaker.draconicstemcells.name=Драконьи стволовые клетки
+item.contenttweaker.gemsensor.name=Датчик самоцветов
+item.contenttweaker.radiumsalt.name=Соль радия
+item.contenttweaker.warpengine.name=Варп-двигатель
+item.contenttweaker.universalnavigator.name=Универсальный навигатор
+item.contenttweaker.deuteriumrover.name=Дейтериевый ровер
+item.contenttweaker.helium3rover.name=Ровер для гелия-3
+
+item.contenttweaker.solidifiedargon.name=Твёрдый аргон
+item.contenttweaker.solidifiedchlorine.name=Твёрдый хлор
+item.contenttweaker.solidifiedfluorine.name=Твёрдый фтор
+item.contenttweaker.solidifiedhelium.name=Твёрдый гелий
+item.contenttweaker.solidifiedhydrogen.name=Твёрдый водород
+item.contenttweaker.solidifiedkrypton.name=Твёрдый криптон
+item.contenttweaker.solidifiedmercury.name=Твёрдая ртуть
+item.contenttweaker.solidifiedneon.name=Твёрдый неон
+item.contenttweaker.solidifiednitrogen.name=Твёрдый азот
+item.contenttweaker.solidifiedoxygen.name=Твёрдый кислород
+item.contenttweaker.solidifiedradon.name=Твёрдый радон
+item.contenttweaker.solidifiedxenon.name=Твёрдый ксенон
+
+item.contenttweaker.heartofauniverse.name=Сердце вселенной
+item.contenttweaker.netherstarsouth.name=Остриё звезды Нижнего мира (юг)
+item.contenttweaker.netherstareast.name=Остриё звезды Нижнего мира (восток)
+item.contenttweaker.netherstarwest.name=Остриё звезды Нижнего мира (запад)
+
+fluid.neon=Газообразный неон
+fluid.xenon=Газообразный ксенон
+fluid.krypton=Газообразный криптон
+fluid.elementalreduction=Жидкость для восстановления элементов
+fluid.einsteinium=Эйнштейний
+fluid.berkelium=Берклий
+fluid.californium=Калифорний
+fluid.awakeneddraconium=Расплавленный пробуждённый драконий
+fluid.curium=Кюрий
+fluid.neptunium=Нептуний
+fluid.plutonium2=Плутоний
+fluid.uranium233=Уран-233
+fluid.moltencreativeportabletank=Расплавленный творческий портативный резервуар
+fluid.moltencrystalmatrix=Расплавленная кристальная матрица
+fluid.moltennetherstar=Расплавленная звезда Нижнего мира
+fluid.moltenempoweredvoid=Расплавленный усиленный кристалл Бездны
+fluid.moltenempoweredrestonia=Расплавленный усиленный кристалл Рестонии
+fluid.moltenempoweredpalis=Расплавленный усиленный кристалл Палиса
+fluid.moltenempoweredenori=Расплавленный усиленный кристалл Энори
+fluid.moltenempowereddiamatine=Расплавленный усиленный кристалл Диаматина
+fluid.moltenempoweredemeradic=Расплавленный усиленный кристалл Изумруда
+fluid.moltensoularium=Расплавленный соулярий
+fluid.moltendarksoularium=Расплавленный тёмный соулярий
+
+item.contenttweaker.stabilizedeinsteinium.name=Стабилизированный эйнштейний
+item.contenttweaker.stabilizedberkelium.name=Стабилизированный берклий
+item.contenttweaker.stabilizedplutonium.name=Стабилизированный плутоний
+item.contenttweaker.stabilizeduranium.name=Стабилизированный уран
+item.contenttweaker.stabilizedneptunium.name=Стабилизированный нептуний
+item.contenttweaker.stabilizedamericium.name=Стабилизированный америций
+item.contenttweaker.stabilizedcurium.name=Стабилизированный кюрий
+item.contenttweaker.stabilizedcalifornium.name=Стабилизированный калифорний
+item.contenttweaker.stabilizedthorium.name=Стабилизированный торий
+
+item.contenttweaker.compressedoctadiccapacitor.name=Сжатый октадный конденсатор
+item.contenttweaker.doublecompressedoctadiccapacitor.name=Дважды сжатый октадный конденсатор
+item.contenttweaker.ultimate_circuit.name=Абсолютная схема
+item.contenttweaker.ultimate_power_storage.name=Абсолютное хранилище энергии
+item.contenttweaker.ultimate_generator.name=Абсолютный генератор
+item.contenttweaker.ultimate_crafting_table.name=Абсолютный стол крафта
+item.contenttweaker.ultimate_gem.name=Абсолютный самоцвет
+
+item.contenttweaker.dragonlairdata.name=Данные о логове дракона
+item.contenttweaker.witherrealmdata.name=Данные о мире Иссушителя
+tile.contenttweaker.denseoilshale.name=Плотная руда нефтеносных песков
+item.contenttweaker.impossiblerealmdata.name=Данные о невозможном мире
+item.contenttweaker.sentientgear.name=Ядро разумной шестерни
+item.contenttweaker.lairoftheclockworkkingdata.name=Данные о логове Короля часовых механизмов
+item.contenttweaker.lairofthechaosguardiandata.name=Данные о логове Хаос-стража
+item.contenttweaker.universecreationdata.name=Данные о создании вселенной
+item.contenttweaker.stellarcreationdata.name=Данные о создании звезды
+item.contenttweaker.densehydrogen.name=Плотный водород
+item.contenttweaker.ultradensehydrogen.name=Сверхплотный водород
+
+tile.contenttweaker.microverse_casing.name=Корпус проектора микровселенной
+tile.contenttweaker.microverse_vent.name=Вентиляция проектора микровселенной
+
+item.contenttweaker.eightsmore.name=Октос'м-слиток из восьми S'more
+item.contenttweaker.sixteensmore.name=Гексадекас'м-слиток из шестнадцати S'more
+item.contenttweaker.thirtytwosmore.name=Триаконтадиос'м-слиток из половины стака S'more
+item.contenttweaker.sixtyfoursmore.name=Гексеконтатессарас'м-слиток из стака S'more
+
+item.contenttweaker.hand_framing_tool.name=Ручной рамочный инструмент
+
+item.contenttweaker.hand_framing_tool.desc1=Обрамите свои инструменты вручную!
+item.contenttweaker.hand_framing_tool.desc2=Ручной рамочный инструмент позволяет обрамлять ящики, уже установленные в мире.
+item.contenttweaker.hand_framing_tool.desc3=Для этого сам инструмент нужно обрамить на верстаке. Смотрите рецепты крафта предмета в JEI.
+item.contenttweaker.hand_framing_tool.desc4=После этого, когда инструмент обрамлён, нажатие правой кнопкой мыши по любому ящику в мире обрамит его.
+item.contenttweaker.hand_framing_tool.desc5=Дополнительно инструмент можно заполнить палками по рецепту верстака. Из каждого слота будет израсходовано до стопки палок.
+item.contenttweaker.hand_framing_tool.desc6=Затем инструмент можно использовать, чтобы превратить обычные ящики в обрамлённые, израсходовав на это 8 палок.
+
+item.contenttweaker.pulsatingdust.name=Пульсирующая пыль
+item.contenttweaker.pulsatingmesh.name=Пульсирующая сетка
+
+tile.contenttweaker.simulation_casing.name=Корпус машины из тёмной стали с наквадаховым покрытием
+tile.contenttweaker.simulation_casing_2.name=Корпус машины из наквадаха

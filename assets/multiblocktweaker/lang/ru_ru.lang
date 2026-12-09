@@ -1,0 +1,34 @@
+multiblocktweaker.machine.cryogenicairdistillation.name=Колонна криогенной ректификации
+multiblocktweaker.machine.small_microverse.name=Малый проектор микровселенной
+multiblocktweaker.machine.medium_microverse.name=Средний проектор микровселенной
+multiblocktweaker.machine.large_microverse.name=Большой проектор микровселенной
+multiblocktweaker.machine.oildrillingrig.name=Буровая установка
+multiblocktweaker.machine.naquadahreactormk1.name=Наквадаховый реактор Mark 1
+multiblocktweaker.machine.naquadahreactormk2.name=Наквадаховый реактор Mark 2
+multiblocktweaker.machine.lunarminingstation.name=Лунная добывающая станция
+
+multiblocktweaker.multiblock.cryogenicairdistillation.description=Криогенная воздухоразделительная установка для фракционной перегонки сжиженного воздуха и благородных газов.
+multiblocktweaker.multiblock.small_microverse.description=Машина, стабилизирующая проекцию в микровселенные для простых миссий микродобытчиков.
+multiblocktweaker.multiblock.medium_microverse.description=Продвинутая машина, стабилизирующая проекцию в микровселенные для сложных миссий в самые глубины космоса.
+multiblocktweaker.multiblock.large_microverse.description=Элитная машина, стабилизирующая проекцию в микровселенные для экзотических миссий, включая схлопывание микровселенной целиком.
+multiblocktweaker.multiblock.oildrillingrig.description=Конструкция, которая «бурит» нефть, добывая её буквально из воздуха.
+multiblocktweaker.multiblock.naquadahreactormk1.description=Продвинутый реактор, вырабатывающий энергию за счёт распада стержней обогащённого наквадаха и наквадрии.
+multiblocktweaker.multiblock.naquadahreactormk2.description=Элитный реактор, получающий больше энергии от распада стержней обогащённого наквадаха и наквадрии.
+multiblocktweaker.multiblock.lunarminingstation.description=Добывающая установка, которая §lсобирается только на Луне§r. Она запускает роверы для сбора редких изотопов гелия и водорода.
+
+recipemap.cryogenicairdistillation.name=Криогенная ректификация воздуха
+recipemap.small_microverse.name=Малая миссия в микровселенную
+recipemap.medium_microverse.name=Средняя миссия в микровселенную
+recipemap.large_microverse.name=Большая миссия в микровселенную
+recipemap.oildrillingrig.name=Бурение нефти
+recipemap.naquadahreactormk1.name=Распад наквадаха (Mark 1)
+recipemap.naquadahreactormk2.name=Распад наквадаха (Mark 2)
+recipemap.lunarminingstation.name=Добыча на Луне
+
+gregtech.recipe.chance=Шанс: %s%%; удваивается с каждым уровнем
+
+
+# Multiblock Simulation Chamber
+multiblocktweaker.machine.dml_sim_chamber.name=Симуляционный суперкомпьютер
+multiblocktweaker.multiblock.dml_sim_chamber.description=Мощное устройство симуляции, способное проводить сложные симуляции быстрее, чем когда-либо.
+recipemap.dml_sim_chamber.name=Симуляционный суперкомпьютер

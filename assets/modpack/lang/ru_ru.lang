@@ -1,0 +1,164 @@
+// Vanilla
+item.shears.name=Железные ножницы
+
+
+// Actually Additions
+tile.actuallyadditions.block_misc_iron_casing.name=Алюминиевый корпус
+
+
+// Advanced Rocketry
+tile.fuelStation.name=Заправочная станция
+
+
+// ArmorPlus
+item.armorplus.coal_helmet.name=Шлем с углеродным покрытием
+item.armorplus.coal_chestplate.name=Нагрудник с углеродным покрытием
+item.armorplus.coal_leggings.name=Поножи с углеродным покрытием
+item.armorplus.coal_boots.name=Ботинки с углеродным покрытием
+
+
+// Craftable Nether Stars
+item.star_fragment.name=Остриё звезды Нижнего мира (север)
+
+
+// Deep Mob Evolution
+tile.deepmoblearning.machine_casing.name=Корпус машины из тёмной стали
+item.deepmoblearning.polymer_clay.name=Пульсирующая полимерная глина
+
+
+// EnderIO
+tile.block_dark_iron_bars.name=Прутья из тёмной стали
+item.item_dark_steel_helmet.name=Шлем из тёмной стали
+item.item_dark_steel_chestplate.name=Нагрудник из тёмной стали
+item.item_dark_steel_leggings.name=Поножи из тёмной стали
+item.item_dark_steel_boots.name=Ботинки из тёмной стали
+item.item_end_steel_helmet.name=Шлем из эндер-стали
+item.item_end_steel_chestplate.name=Нагрудник из эндер-стали
+item.item_end_steel_leggings.name=Поножи из эндер-стали
+item.item_end_steel_boots.name=Ботинки из эндер-стали
+tile.block_cap_bank.activated.name=Продвинутая батарея конденсаторов
+tile.block_enchanter.name=Зачарователь из тёмной стали
+item.item_basic_capacitor.basic.name=Базовый RF-конденсатор
+item.item_basic_capacitor.activated.name=Двухслойный RF-конденсатор
+item.item_basic_capacitor.ender.name=Октадный RF-конденсатор
+enderio.item_power_conduit.name=Энергопроводник из проводящего железа
+enderio.item_power_conduit_enhanced.name=Энергопроводник из энергетического сплава
+enderio.item_power_conduit_ender.name=Энергопроводник из энергичного сплава
+enderio.item_endergy_conduit_iron.name=Энергопроводник из эндер-стали
+enderio.item_endergy_conduit_electrum.name=Энергопроводник из люмиума
+enderio.item_endergy_conduit_copper.name=Энергопроводник из сигналума
+enderio.item_endergy_conduit_cobble.name=Энергопроводник из эндериума
+enderio.item_endergy_conduit_melodic.name=Энергопроводник из дракония
+enderio.item_endergy_conduit_stellar.name=Энергопроводник из сверхпроводника
+
+
+// ExtendedCrafting
+item.ec.material_ultimater_catalyst.name=Катализатор слияния
+item.ec.material_ultimater_component.name=Компонент слияния
+item.ec.material_ultimate_ingot.name=Слиток омниума
+item.ec.material_ultimate_nugget.name=Кусочек омниума
+item.ec.material_ender_star.name=Эндест-звезда
+item.ec.material_enhanced_ender_nugget.name=Кусочек эндест-звезды
+item.ec.singularity_ultimate.name=Крупица омниума
+tile.ec.storage_ultimate.name=Блок омниума
+tile.ec.storage_ender_star.name=Блок эндест-звёзд
+tile.ec.table_advanced.name=Стол Extended Crafting
+tile.ec.table_elite.name=Элитный стол Extended Crafting
+tile.ec.table_ultimate.name=Абсолютный стол Extended Crafting
+tile.ec.trimmed_iron.name=Блок чёрной стали
+tile.ec.trimmed_gold.name=Блок чёрной стали
+tile.ec.trimmed_diamond.name=Блок чёрной стали
+tile.ec.trimmed_emerald.name=Блок чёрной стали
+tile.ec.trimmed_crystaltine.name=Блок чёрной стали
+tile.ec.trimmed_ultimate.name=Блок чёрной стали
+tooltip.ec.trimmed_ultimate=С омниумовой отделкой
+
+
+// GregTech
+metaitem.circuit.energy_flow.name=Кристальный процессор
+metaitem.circuit.quantum_processor.name=§5Квантовая схема
+metaitem.circuit.nano_processor_assembly.name=Нанопроцессор
+metaitem.circuit.nano_processor.name=Наносхема
+metaitem.circuit.processor_assembly.name=Микропроцессор
+metaitem.circuit.basic_electronic.name=Электронная схема
+metaitem.circuit.basic.name=Примитивная схема
+metaitem.quantumeye.name=Квантовый глаз
+metaitem.board.phenolic.name=Фенольная подложка
+metaitem.circuit.wetware_processor.name=Мокротельная схема
+metaitem.circuit.wetware_assembly.name=Мокротельный процессор
+metaitem.circuit.wetware_super_computer.name=Массив мокротельных процессоров
+metaitem.circuit.wetware_mainframe.name=Мейнфрейм мокротельных процессоров
+metaitem.quantumstar.name=§5Квантовая звезда
+gregtech.machine.electric_blast_furnace.name=Контроллер электродоменной печи
+gregtech.machine.fluid_hatch.import.ulv.name=Люк ввода жидкости (ULV)
+gregtech.machine.fluid_hatch.export.ulv.name=Люк вывода жидкости (ULV)
+gregtech.machine.fluid_hatch.import.lv.name=Люк ввода жидкости (LV)
+gregtech.machine.fluid_hatch.export.lv.name=Люк вывода жидкости (LV)
+gregtech.machine.fluid_hatch.import.mv.name=Люк ввода жидкости (MV)
+gregtech.machine.fluid_hatch.export.mv.name=Люк вывода жидкости (MV)
+gregtech.machine.fluid_hatch.import.hv.name=Люк ввода жидкости (HV)
+gregtech.machine.fluid_hatch.export.hv.name=Люк вывода жидкости (HV)
+gregtech.machine.fluid_hatch.import.ev.name=Люк ввода жидкости (EV)
+gregtech.machine.fluid_hatch.export.ev.name=Люк вывода жидкости (EV)
+gregtech.machine.fluid_hatch.import.iv.name=Люк ввода жидкости (IV)
+gregtech.machine.fluid_hatch.export.iv.name=Люк вывода жидкости (IV)
+gregtech.machine.fluid_hatch.import.luv.name=Люк ввода жидкости (LuV)
+gregtech.machine.fluid_hatch.export.luv.name=Люк вывода жидкости (LuV)
+gregtech.machine.fluid_hatch.import.zpm.name=Люк ввода жидкости (ZPM)
+gregtech.machine.fluid_hatch.export.zpm.name=Люк вывода жидкости (ZPM)
+gregtech.machine.fluid_hatch.import.uv.name=Люк ввода жидкости (UV)
+gregtech.machine.fluid_hatch.export.uv.name=Люк вывода жидкости (UV)
+gregtech.machine.fluid_hatch.import.max.name=Люк ввода жидкости (MAX)
+gregtech.machine.fluid_hatch.export.max.name=Люк вывода жидкости (MAX)
+item.ruby.lens=Красная линза
+item.emerald.lens=Зелёная линза
+item.blue_topaz.lens=Синяя линза
+item.amethyst.lens=Драконья линза
+tile.turbine_casing.steel_turbine_casing.name=Корпус турбины из магналия
+
+
+// NoNetherPortals
+nomifactory.nonetherportals=Порталы в Нижний мир отключены в §5Nomifactory§r. Следуйте книге квестов, чтобы открыть §6Адские торты§r!
+
+
+// Thermal Expansion / Foundation
+item.thermalexpansion.frame.frameCell2.name=Рама двигателя микродобытчика
+item.thermalexpansion.frame.frameCell3.name=Рама двигателя микродобытчика (сигналум)
+item.thermalexpansion.frame.frameCell4.name=Рама двигателя микродобытчика (эндериум)
+item.thermalexpansion.frame.frameCell2Filled.name=Ядро двигателя микродобытчика
+item.thermalexpansion.frame.frameCell3Filled.name=Ядро двигателя микродобытчика (сигналум)
+item.thermalexpansion.frame.frameCell4Filled.name=Ядро двигателя микродобытчика (эндериум)
+item.thermalexpansion.frame.frameDevice.name=Корпус термического устройства
+item.thermalexpansion.frame.frameMachine.name=Корпус термической машины
+item.thermalfoundation.tool.bronzeHammer.name=Бронзовый горный молот
+item.thermalfoundation.tool.copperHammer.name=Медный горный молот
+item.thermalfoundation.tool.diamondHammer.name=Алмазный горный молот
+item.thermalfoundation.tool.ironHammer.name=Железный горный молот
+item.thermalfoundation.tool.platinumHammer.name=Платиновый горный молот
+item.thermalfoundation.tool.steelHammer.name=Стальной горный молот
+item.thermalfoundation.tool.stoneHammer.name=Каменный горный молот
+item.thermalfoundation.tool.tinHammer.name=Оловянный горный молот
+item.thermalfoundation.material.dustMithril.name=Пыль металла, наполненного маной
+
+
+// Modular Machinery
+tile.modularmachinery.blockcontroller.name=Контроллер модульной машины
+
+
+// Ranged Pumps
+block.rangedpumps:pump.name=Эндер-насос
+
+
+// Simple Fluid Tanks
+tile.tankBlock.name=Блок многоблочного жидкостного резервуара
+tile.valveBlock.name=Клапан многоблочного жидкостного резервуара
+item.wrench.name=Ключ для многоблочного жидкостного резервуара
+
+
+// SimplyJetpacks
+item.simplyjetpacks.armor_Plating_EIO1.name=Бронепластина из кованого железа
+
+
+// NAE2
+nae2.jei.missing.partialcraft.2=Удерживайте Ctrl, чтобы обойти.
+nae2.jei.missing.bypasscraft.2=Удерживайте Ctrl, чтобы обойти.

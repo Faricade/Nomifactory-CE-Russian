@@ -1,0 +1,45 @@
+name: Build & Release Resource Pack
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'assets/**'
+      - 'pack.mcmeta'
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Verify required files exist
+        run: |
+          if [ ! -d "assets" ] || [ ! -f "pack.mcmeta" ]; then
+            echo "Error: 'assets/' directory or 'pack.mcmeta' missing from root."
+            exit 1
+          fi
+
+      - name: Create Resource Pack Archive
+        run: |
+          # Package /assets and /pack.mcmeta into the zip
+          zip -r "Nomifactory-RU.zip" assets pack.mcmeta
+
+      - name: Generate Release Tag
+        id: vars
+        run: |
+          TAG_NAME="v$(date +'%Y.%m.%d-%H%M')"
+          echo "tag=$TAG_NAME" >> $GITHUB_OUTPUT
+
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release create "${{ steps.vars.outputs.tag }}" "Nomifactory-RU.zip" \
+            --title "Release ${{ steps.vars.outputs.tag }}" \
+            --generate-notes
