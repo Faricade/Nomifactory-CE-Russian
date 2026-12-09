@@ -43,7 +43,7 @@ item.item_basic_capacitor.activated.name=Двухслойный RF-конден�
 item.item_basic_capacitor.ender.name=Октадный RF-конденсатор
 enderio.item_power_conduit.name=Энергопроводник из проводящего железа
 enderio.item_power_conduit_enhanced.name=Энергопроводник из энергетического сплава
-enderio.item_power_conduit_ender.name=Энергопроводник из энергичного сплава
+enderio.item_power_conduit_ender.name=Энергопроводник из вибрирующего сплава
 enderio.item_endergy_conduit_iron.name=Энергопроводник из эндер-стали
 enderio.item_endergy_conduit_electrum.name=Энергопроводник из люмиума
 enderio.item_endergy_conduit_copper.name=Энергопроводник из сигналума
@@ -62,9 +62,9 @@ item.ec.material_enhanced_ender_nugget.name=Кусочек эндест-звез
 item.ec.singularity_ultimate.name=Крупица омниума
 tile.ec.storage_ultimate.name=Блок омниума
 tile.ec.storage_ender_star.name=Блок эндест-звёзд
-tile.ec.table_advanced.name=Стол Extended Crafting
-tile.ec.table_elite.name=Элитный стол Extended Crafting
-tile.ec.table_ultimate.name=Абсолютный стол Extended Crafting
+tile.ec.table_advanced.name=Продвинутый верстак
+tile.ec.table_elite.name=Элитный верстак
+tile.ec.table_ultimate.name=Максимальный верстак
 tile.ec.trimmed_iron.name=Блок чёрной стали
 tile.ec.trimmed_gold.name=Блок чёрной стали
 tile.ec.trimmed_diamond.name=Блок чёрной стали
@@ -128,8 +128,8 @@ item.thermalexpansion.frame.frameCell4.name=Рама двигателя микр
 item.thermalexpansion.frame.frameCell2Filled.name=Ядро двигателя микродобытчика
 item.thermalexpansion.frame.frameCell3Filled.name=Ядро двигателя микродобытчика (сигналум)
 item.thermalexpansion.frame.frameCell4Filled.name=Ядро двигателя микродобытчика (эндериум)
-item.thermalexpansion.frame.frameDevice.name=Корпус термического устройства
-item.thermalexpansion.frame.frameMachine.name=Корпус термической машины
+item.thermalexpansion.frame.frameDevice.name=Рамка термического устройства
+item.thermalexpansion.frame.frameMachine.name=Рамка термического механизма
 item.thermalfoundation.tool.bronzeHammer.name=Бронзовый горный молот
 item.thermalfoundation.tool.copperHammer.name=Медный горный молот
 item.thermalfoundation.tool.diamondHammer.name=Алмазный горный молот
@@ -138,7 +138,7 @@ item.thermalfoundation.tool.platinumHammer.name=Платиновый горны�
 item.thermalfoundation.tool.steelHammer.name=Стальной горный молот
 item.thermalfoundation.tool.stoneHammer.name=Каменный горный молот
 item.thermalfoundation.tool.tinHammer.name=Оловянный горный молот
-item.thermalfoundation.material.dustMithril.name=Пыль металла, наполненного маной
+item.thermalfoundation.material.dustMithril.name=Измельчённый мифрил
 
 
 // Modular Machinery
@@ -160,5 +160,5 @@ item.simplyjetpacks.armor_Plating_EIO1.name=Бронепластина из ко
 
 
 // NAE2
-nae2.jei.missing.partialcraft.2=Удерживайте Ctrl, чтобы обойти.
-nae2.jei.missing.bypasscraft.2=Удерживайте Ctrl, чтобы обойти.
+nae2.jei.missing.partialcraft.2=Удерживайте Ctrl для игнорирования.
+nae2.jei.missing.bypasscraft.2=Удерживайте Ctrl для игнорирования.
