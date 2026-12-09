@@ -1,22 +1,22 @@
-material.conductive_iron=проводящее железо
-material.pulsating_iron=пульсирующее железо
-material.energetic_alloy=энергетический сплав
-material.vibrant_alloy=энергичный сплав
-material.dark_steel=тёмная сталь
-material.lumium=люмиум
-material.signalum=сигналум
-material.enderium=эндериум
-material.electrical_steel=электротехническая сталь
-material.end_steel=эндер-сталь
-material.ardite=ардит
-material.manyullyn=манюллин
-material.omnium=омниум
-material.draconium=драконий
-material.microversium=микроверсиум
+material.conductive_iron=Проводящее железо
+material.pulsating_iron=Пульсирующее железо
+material.energetic_alloy=Энергетический сплав
+material.vibrant_alloy=Вибрирующий сплав
+material.dark_steel=Тёмная сталь
+material.lumium=Люмиум
+material.signalum=Сигналум
+material.enderium=Эндериум
+material.electrical_steel=Электролизированная сталь
+material.end_steel=Эндер-сталь
+material.ardite=Ардит
+material.manyullyn=Манюллин
+material.omnium=Омниум
+material.draconium=Драконий
+material.microversium=Микроверсиум
 
 item.contenttweaker.omnicoin.name=Номипенни [1]
-item.contenttweaker.omnicoin5.name=Номиникл [5]
-item.contenttweaker.omnicoin25.name=Номиквотер [25]
+item.contenttweaker.omnicoin5.name=Номиникель [5]
+item.contenttweaker.omnicoin25.name=Номичетвертак [25]
 item.contenttweaker.omnicoin100.name=Номидоллар [100]
 
 item.contenttweaker.woodenwidget.name=Деревянный виджет
@@ -83,7 +83,7 @@ item.contenttweaker.tiereightship.name=Микролевиафаноубийца 
 item.contenttweaker.tiernineship.name=Микросолнцеед 9-го уровня с этерниевой обшивкой
 item.contenttweaker.tiertenship.name=Микровселеножнец 10-го уровня с нейтрониевой обшивкой
 item.contenttweaker.moondust.name=Лунная пыль
-item.contenttweaker.quantumflux.name=Квантовый поток
+item.contenttweaker.quantumflux.name=Квантовый флюкс
 
 item.contenttweaker.t1guidance.name=Базовая система наведения микродобытчика
 item.contenttweaker.t1laser.name=Базовый горный лазер
@@ -119,7 +119,7 @@ item.contenttweaker.creativeportabletankmold.name=Форма (творчески
 item.contenttweaker.conductivewire.name=Провод из проводящего железа
 item.contenttweaker.pulsatingwire.name=Провод из пульсирующего железа
 item.contenttweaker.energeticwire.name=Провод из энергетического сплава
-item.contenttweaker.vibrantwire.name=Провод из энергичного сплава
+item.contenttweaker.vibrantwire.name=Провод из вибрирующего сплава
 
 item.contenttweaker.knightslimeingot.name=Слиток рыцарской слизи
 item.contenttweaker.endstonedust.name=Пыль камня Края
@@ -223,7 +223,7 @@ item.contenttweaker.sixtyfoursmore.name=Гексеконтатессарас'м-
 
 item.contenttweaker.hand_framing_tool.name=Ручной рамочный инструмент
 
-item.contenttweaker.hand_framing_tool.desc1=Обрамите свои инструменты вручную!
+item.contenttweaker.hand_framing_tool.desc1=Обрамите свои ящики вручную!
 item.contenttweaker.hand_framing_tool.desc2=Ручной рамочный инструмент позволяет обрамлять ящики, уже установленные в мире.
 item.contenttweaker.hand_framing_tool.desc3=Для этого сам инструмент нужно обрамить на верстаке. Смотрите рецепты крафта предмета в JEI.
 item.contenttweaker.hand_framing_tool.desc4=После этого, когда инструмент обрамлён, нажатие правой кнопкой мыши по любому ящику в мире обрамит его.
