@@ -16,7 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v7
+        uses: actions/checkout@v4
 
       - name: Verify required files exist
         run: |
@@ -25,21 +25,26 @@ jobs:
             exit 1
           fi
 
-      - name: Create Resource Pack Archive
+      - name: Create Resource Pack Archives
         run: |
-          # Package /assets and /pack.mcmeta into the zip
+          # 1. Full archive (with questbook)
           zip -r "Nomifactory-RU.zip" assets pack.mcmeta
+
+          # 2. Archive without questbook
+          zip -r "Nomifactory-RU-no-questbook.zip" assets pack.mcmeta -x "assets/questbook*"
 
       - name: Generate Release Tag
         id: vars
         run: |
-          TAG_NAME="v$(date +'%Y.%m.%d-%H%M')"
+          TAG_NAME="v$(date +'%Y.%m').${{ github.run_number }}"
           echo "tag=$TAG_NAME" >> $GITHUB_OUTPUT
 
       - name: Publish GitHub Release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release create "${{ steps.vars.outputs.tag }}" "Nomifactory-RU.zip" \
+          gh release create "${{ steps.vars.outputs.tag }}" \
+            "Nomifactory-RU.zip" \
+            "Nomifactory-RU-no-questbook.zip" \
             --title "Release ${{ steps.vars.outputs.tag }}" \
             --generate-notes
